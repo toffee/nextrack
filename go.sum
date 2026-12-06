@@ -90,6 +90,8 @@ github.com/gethinode/hinode/v3 v3.54.12 h1:Knci/wUhu2/z+oOH0yN79vPkUScZHcPfvKd50
 github.com/gethinode/hinode/v3 v3.54.12/go.mod h1:HLkUFjOpFYFprLamms+bW/lPlruSUf57uVtG+zvQTws=
 github.com/gethinode/hinode/v3 v3.54.25 h1:MSS6JWOyLim+qGrkxSILuNg64eXGcEK/OpiebPQQJvw=
 github.com/gethinode/hinode/v3 v3.54.25/go.mod h1:5uggoFsceSlialmBpcZwXVj5UKVQX57eivS9jkjGx5U=
+github.com/gethinode/hinode/v3 v3.55.1 h1:6n6i/jQYcyERgt6HSkXufQ0H00vMMVThGucrubkrCxs=
+github.com/gethinode/hinode/v3 v3.55.1/go.mod h1:40na9Q6gs5mWHtVEKg1Z+l0yydikMuxQH7Nfw3WT1so=
 github.com/gethinode/mod-blocks/v2 v2.3.5 h1:9NCaMM35Px11iiN6ZXaDKYkj2VMUMeslcyV3nZon/Ng=
 github.com/gethinode/mod-blocks/v2 v2.3.5/go.mod h1:jasWmqif6QIEWQXckSIOPxB5fGZcJZENfh728ZUkIng=
 github.com/gethinode/mod-blocks/v2 v2.3.6 h1:xWvoWBfMXKTjsFuVh3sGZK80uQF1gl6gGt8w4GsZHiE=
@@ -154,6 +156,8 @@ github.com/gethinode/mod-csp v1.0.17 h1:7/5ext9eonV09HXcc9sS7qOJhiMiCyGgZY3UDWab
 github.com/gethinode/mod-csp v1.0.17/go.mod h1:Nb22QMicoUHgZQUKP5TCgVrSI8K3KU7jLuLBShmotjg=
 github.com/gethinode/mod-csp v1.0.18 h1:Zv3lbJuj3nq2fT2OMiv1o6N5IbgtAhjBX4HhnTjECI8=
 github.com/gethinode/mod-csp v1.0.18/go.mod h1:Nb22QMicoUHgZQUKP5TCgVrSI8K3KU7jLuLBShmotjg=
+github.com/gethinode/mod-csp v1.0.20 h1:y7BzHi67N9aehkr+Kz+Oax0Vke74+zYecKoMxHhnI24=
+github.com/gethinode/mod-csp v1.0.20/go.mod h1:Nb22QMicoUHgZQUKP5TCgVrSI8K3KU7jLuLBShmotjg=
 github.com/gethinode/mod-flexsearch/v5 v5.3.2 h1:GiWAgVEFHzaLwlmeVIx6oXr8JyVqg54NT0b3AnA4WF8=
 github.com/gethinode/mod-flexsearch/v5 v5.3.2/go.mod h1:LDnuQhxaX9DzGFCHhAI4N7SjbdtVQWUwXAx2KZPxfhM=
 github.com/gethinode/mod-flexsearch/v5 v5.3.3 h1:Djop82QiNhtuyGT7N2FTSVy8OUTfnIbtRVaX+3aY/5w=
@@ -180,6 +184,8 @@ github.com/gethinode/mod-google-analytics/v2 v2.0.6 h1:BhUn4NlNkZV6eo2GCgQa+Ws8b
 github.com/gethinode/mod-google-analytics/v2 v2.0.6/go.mod h1:y4ZlacA8FSXjmvn9P8cZshOrBB5Wc+3p0DKSehkk+8E=
 github.com/gethinode/mod-google-analytics/v2 v2.0.7 h1:Nd9a/YouEDWCgP202m+FARfkt6dIJtTe4QGE+qXhE2w=
 github.com/gethinode/mod-google-analytics/v2 v2.0.7/go.mod h1:y4ZlacA8FSXjmvn9P8cZshOrBB5Wc+3p0DKSehkk+8E=
+github.com/gethinode/mod-google-analytics/v2 v2.0.9 h1:+uGkFZ0m4dakp4ygW/3BBU2bkkpPLxuDkKVVxxnxN/g=
+github.com/gethinode/mod-google-analytics/v2 v2.0.9/go.mod h1:y4ZlacA8FSXjmvn9P8cZshOrBB5Wc+3p0DKSehkk+8E=
 github.com/gethinode/mod-katex v1.1.7 h1:L2kNwzaerFRESS7nEZsvaMArpisc3iowBwKoaGQ1UII=
 github.com/gethinode/mod-katex v1.1.7/go.mod h1:ln7664LD/SlluqAjGf32MRSbVXBOn+nJaTx00mzugE8=
 github.com/gethinode/mod-katex v1.1.8 h1:3qrceDxpwTL1YgRIpqPG6WeTPKHof7VUbsH4sz6hg6E=
@@ -192,6 +198,8 @@ github.com/gethinode/mod-leaflet/v3 v3.1.4 h1:tyMC3gQX2Hs6/Zk/pQyRhorBr928pubw7p
 github.com/gethinode/mod-leaflet/v3 v3.1.4/go.mod h1:eiNhr24pY4+MrMCuJF2MAa+c5mPrD90UM4GZxJproic=
 github.com/gethinode/mod-leaflet/v3 v3.1.5 h1:36voMz657+yWywJRAdmQBrvc9d1Qms+OOFhasbeOCNE=
 github.com/gethinode/mod-leaflet/v3 v3.1.5/go.mod h1:eiNhr24pY4+MrMCuJF2MAa+c5mPrD90UM4GZxJproic=
+github.com/gethinode/mod-leaflet/v3 v3.1.6 h1:Zm0kBsuizMpdZRiyUnhZdidT73SNwjYlTSKmIpMpYmY=
+github.com/gethinode/mod-leaflet/v3 v3.1.6/go.mod h1:eiNhr24pY4+MrMCuJF2MAa+c5mPrD90UM4GZxJproic=
 github.com/gethinode/mod-lottie/v3 v3.0.4 h1:I5g+62ed9AhcXqyaWkRrjF33jweR1ZLNuvwVGTQfVSg=
 github.com/gethinode/mod-lottie/v3 v3.0.4/go.mod h1:f9uYnBJj63yZRqJD/bW126r0WjLW337UQOvcqCEviVc=
 github.com/gethinode/mod-lottie/v3 v3.0.5 h1:Wsr1B7Enbifa4CSMiN7dS1g6QLomvT8hT4N3TGLnr6s=
@@ -210,6 +218,8 @@ github.com/gethinode/mod-mermaid/v5 v5.1.4 h1:oaaCp2zZlgh+MVYU++RRvuuErs2tIG4eHu
 github.com/gethinode/mod-mermaid/v5 v5.1.4/go.mod h1:cEoOWNxGgKVQHY8b6SeyQmaygY0XzkU6gZq8VB/1giI=
 github.com/gethinode/mod-mermaid/v5 v5.1.5 h1:pPuRAR2HCex/xGs4Ukxa/pVcNznYF7lCDa4XYh1GmH8=
 github.com/gethinode/mod-mermaid/v5 v5.1.5/go.mod h1:cEoOWNxGgKVQHY8b6SeyQmaygY0XzkU6gZq8VB/1giI=
+github.com/gethinode/mod-mermaid/v5 v5.1.7 h1:pb4bo0Fue1vzI/Ni9bAm+eCqUCHo4Wp4vCjZGSvlRwo=
+github.com/gethinode/mod-mermaid/v5 v5.1.7/go.mod h1:R3+6edGPc4DZwIt9TNlHgsUTg51PXddkBDgD2HYxN7g=
 github.com/gethinode/mod-simple-datatables/v4 v4.1.1 h1:Bidf8FA9SxBBb163D0yteTyad/sNiVK31IdqbcF/tZs=
 github.com/gethinode/mod-simple-datatables/v4 v4.1.1/go.mod h1:irmXKx2jeppfpGRsCC91vN8dA4U2nQfy2eW8bajUeJo=
 github.com/gethinode/mod-simple-datatables/v4 v4.2.0 h1:n1GyPqVQ6o44awWIAiAwg/xZ6LYYQZuTQk6CuagboeI=
@@ -234,6 +244,10 @@ github.com/gethinode/mod-simple-datatables/v4 v4.5.0 h1:m1YoURkJ2Qr9teLNXsxjvJXU
 github.com/gethinode/mod-simple-datatables/v4 v4.5.0/go.mod h1:81JsU0Gr7eGrGczZ7dFnnkJG4rLS+JH+v8guUQLHYfM=
 github.com/gethinode/mod-simple-datatables/v4 v4.5.1 h1:0+Op4E4huR1LUO+5HbZWYZ4sT66pVp7elwSO3iC1YCw=
 github.com/gethinode/mod-simple-datatables/v4 v4.5.1/go.mod h1:QqUJHnY43MWGhkPrvxLhLz8bnKOLdAF/D9yQc2jlqm4=
+github.com/gethinode/mod-simple-datatables/v4 v4.6.0 h1:M8rmceGZ6lb4Y0nHb7a7rHKbEGkJB1k+9R9f/a+zWxw=
+github.com/gethinode/mod-simple-datatables/v4 v4.6.0/go.mod h1:ZO3aFC9DJ4YpEJ+403bCRUzCmrPnMOSnOvkqh9WMxI4=
+github.com/gethinode/mod-simple-datatables/v4 v4.6.1 h1:xuc88248qVAZdVbPQEDBKeol+DAGjfg0VcfNcOTQDq0=
+github.com/gethinode/mod-simple-datatables/v4 v4.6.1/go.mod h1:ZO3aFC9DJ4YpEJ+403bCRUzCmrPnMOSnOvkqh9WMxI4=
 github.com/gethinode/mod-utils/v6 v6.8.5 h1:hzJgNjw6NIORMvxeJ3Q6+qPaPzLc4CQtNTWRXFVjFPM=
 github.com/gethinode/mod-utils/v6 v6.8.5/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
 github.com/gethinode/mod-utils/v6 v6.9.0 h1:+7RsNAfYCaM3rAzwrkTC6Ui3vcpGYWj1Ek1CmUVcaq0=
@@ -268,6 +282,8 @@ github.com/gethinode/mod-utils/v6 v6.19.0 h1:LpTHDqHNrDEVcwwe5BOCje6X03S6a3mqVif
 github.com/gethinode/mod-utils/v6 v6.19.0/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
 github.com/gethinode/mod-utils/v6 v6.19.1 h1:E8+7wdxLAGMvr1iTYSH9JlFCvy6JrwLUC7XPNKyEoyo=
 github.com/gethinode/mod-utils/v6 v6.19.1/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
+github.com/gethinode/mod-utils/v6 v6.19.2 h1:yEudy82l/8+Xz6hVv1TMZbhO/MikKzmoRcQ5X/ypxp0=
+github.com/gethinode/mod-utils/v6 v6.19.2/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
 github.com/mfg92/hugo-shortcode-gallery v1.4.0 h1:QS6L448HSnMSJwnH4HY+euTemuK1Dsq6lfYIRU8cLV4=
 github.com/mfg92/hugo-shortcode-gallery v1.4.0/go.mod h1:SEdbeBGSMX2lP+4nCqqy9AyTWWktUMWXYnR3r1l01Rw=
 github.com/nextapps-de/flexsearch v0.0.0-20260529083235-f7ed963096a0 h1:QDKcU3q39lFGzdVwM6kgCGnW3ibbMfYIi0Rwl62iJpo=
